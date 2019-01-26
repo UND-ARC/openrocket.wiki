@@ -1,1 +1,0 @@
-The component files are located under `core/src/net/sf/openrocket/rocketcomponent/`.  Read through the files there such as `NoseCone.java` for an idea of what the code is like.
